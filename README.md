@@ -1,4 +1,4 @@
-# Dio Lab U5 — Cliente HTTP con Dio, Paginación y Manejo de Errores
+# Lab U5 — Cliente HTTP con Dio, Paginación y Manejo de Errores
 
 Aplicación Flutter que consume la API pública [JSONPlaceholder](https://jsonplaceholder.typicode.com/) para mostrar una lista de posts con **scroll infinito**, **pull-to-refresh**, **estados de UI explícitos** (loading / success / error / empty) y **errores de red tipados**, usando **Dio** como cliente HTTP y **Riverpod** como gestor de estado.
 
